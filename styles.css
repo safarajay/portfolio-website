@@ -481,34 +481,427 @@ section.contact {
         height: 280px;
     }
 
+    .avatar-frame {
+        width: 235px;
+        height: 235px;
+    }
+
     .project-card-wide {
         grid-column: span 1;
     }
+
+    .section {
+        padding: 4rem 0;
+    }
+
+    .hero {
+        padding: 4rem 0 3rem;
+    }
 }
 
-@media (max-width: 720px) {
-    .header-inner {
-        flex-direction: column;
-        align-items: stretch;
+@media (max-width: 768px) {
+    .container {
+        width: min(100%, calc(100% - 2rem));
     }
 
     .primary-nav {
         flex-wrap: wrap;
+        gap: 1rem;
         justify-content: center;
     }
 
+    .primary-nav a {
+        font-size: 0.9rem;
+    }
+
+    h1 {
+        font-size: clamp(2.2rem, 4vw, 3.5rem);
+    }
+
+    .subtitle {
+        font-size: clamp(1.1rem, 1.8vw, 1.5rem);
+    }
+
+    .hero-text {
+        font-size: 0.95rem;
+        line-height: 1.7;
+    }
+
     .hero {
-        padding: 4.5rem 0 2rem;
+        padding: 3.5rem 0 2.5rem;
     }
 
     .avatar-ring {
-        width: 220px;
-        height: 220px;
+        width: 240px;
+        height: 240px;
     }
 
-    .btn,
+    .avatar-frame {
+        width: 200px;
+        height: 200px;
+    }
+
+    .section-title {
+        font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+        margin-bottom: 1.5rem;
+    }
+
+    .section {
+        padding: 3rem 0;
+    }
+
+    .about-image-block {
+        border-radius: 24px;
+    }
+
+    .services-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.8rem;
+    }
+
+    .service-card {
+        padding: 1rem 1rem;
+        border-radius: 14px;
+    }
+
+    .service-card h4 {
+        font-size: 0.95rem;
+    }
+
+    .service-card p {
+        font-size: 0.85rem;
+        line-height: 1.5;
+    }
+
+    .contact-grid {
+        gap: 1.5rem;
+        grid-template-columns: 1fr;
+        padding: 2rem;
+    }
+
+    .whatsapp-btn {
+        width: 100%;
+        min-width: unset;
+    }
+
+    .skill-label {
+        font-size: 0.95rem;
+    }
+
+    .skill-track {
+        height: 12px;
+    }
+
+    section.contact {
+        padding: 4rem 0 5rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .nav-toggle {
+        display: flex;
+    }
+
+    .primary-nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(5, 8, 20, 0.95);
+        backdrop-filter: blur(24px);
+        flex-direction: column;
+        align-items: center;
+        padding: 1.5rem;
+        gap: 1rem;
+        justify-content: flex-start;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+    }
+
+    .primary-nav.active {
+        max-height: 400px;
+    }
+
+    .header-inner {
+        position: relative;
+        flex-direction: row;
+    }
+
+    h1 {
+        font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+    }
+
+    .subtitle {
+        font-size: clamp(1rem, 1.5vw, 1.3rem);
+    }
+
+    .hero-text {
+        font-size: 0.9rem;
+    }
+
+    .hero {
+        padding: 2.5rem 0 2rem;
+    }
+
+    .hero-container {
+        gap: 1.5rem;
+    }
+
+    .avatar-ring {
+        width: 180px;
+        height: 180px;
+    }
+
+    .avatar-frame {
+        width: 150px;
+        height: 150px;
+    }
+
+    .section-title {
+        font-size: clamp(1.3rem, 2vw, 1.8rem);
+    }
+
+    .section {
+        padding: 2.5rem 0;
+    }
+
+    .eyebrow {
+        font-size: 0.7rem;
+    }
+
+    .social-links {
+        gap: 0.6rem;
+    }
+
+    .social-links a {
+        width: 40px;
+        height: 40px;
+    }
+
+    .about-image-block {
+        border-radius: 20px;
+        max-height: 300px;
+    }
+
+    .about-text,
+    .about-note {
+        font-size: 0.9rem;
+    }
+
+    .about-list {
+        padding: 1rem;
+        gap: 0.8rem;
+    }
+
+    .about-list ul {
+        padding-left: 1rem;
+    }
+
+    .about-list li {
+        margin-bottom: 0.5rem;
+        font-size: 0.85rem;
+    }
+
+    .services-list {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+
+    .service-card {
+        padding: 0.9rem;
+    }
+
+    .service-card h4 {
+        font-size: 0.9rem;
+    }
+
+    .service-card p {
+        font-size: 0.8rem;
+    }
+
+    .service-card span {
+        font-size: 0.85rem;
+    }
+
     .btn-primary,
     .btn-small {
         width: 100%;
+        font-size: 0.95rem;
+        padding: 0.8rem 1.2rem;
+    }
+
+    .skill-bar {
+        margin: 0.8rem 0;
+    }
+
+    .skill-label {
+        font-size: 0.85rem;
+    }
+
+    .skill-track {
+        height: 10px;
+    }
+
+    .skill-fill {
+        font-size: 0.75rem;
+        padding-right: 0.5rem;
+    }
+
+    .contact-grid {
+        padding: 1.5rem;
+        border-radius: 20px;
+    }
+
+    .contact-grid p {
+        font-size: 0.9rem;
+    }
+
+    .section-title {
+        margin-bottom: 1.2rem;
+    }
+
+    section.contact {
+        padding: 2.5rem 0 3.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: min(100%, calc(100% - 1.5rem));
+    }
+
+    h1 {
+        font-size: clamp(1.5rem, 3vw, 2.2rem);
+    }
+
+    .subtitle {
+        font-size: clamp(0.9rem, 1.2vw, 1.1rem);
+    }
+
+    .hero-text {
+        font-size: 0.85rem;
+        margin-top: 1rem;
+    }
+
+    .eyebrow {
+        margin-bottom: 0.7rem;
+    }
+
+    .hero {
+        padding: 2rem 0 1.5rem;
+    }
+
+    .hero-copy {
+        max-width: 100%;
+    }
+
+    .avatar-ring {
+        width: 150px;
+        height: 150px;
+    }
+
+    .avatar-frame {
+        width: 125px;
+        height: 125px;
+        border-width: 4px;
+    }
+
+    .section {
+        padding: 1.8rem 0;
+    }
+
+    .section-title {
+        font-size: clamp(1.1rem, 1.8vw, 1.5rem);
+        margin-bottom: 1rem;
+    }
+
+    .about-text,
+    .about-note {
+        font-size: 0.85rem;
+        line-height: 1.6;
+    }
+
+    .about-list {
+        padding: 0.8rem;
+    }
+
+    .about-list strong {
+        font-size: 0.9rem;
+    }
+
+    .about-list ul {
+        padding-left: 0.8rem;
+    }
+
+    .about-list li {
+        font-size: 0.8rem;
+        margin-bottom: 0.4rem;
+    }
+
+    .service-card {
+        padding: 0.8rem;
+    }
+
+    .service-card h4 {
+        font-size: 0.85rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .service-card p {
+        font-size: 0.75rem;
+        line-height: 1.4;
+    }
+
+    .service-card span {
+        font-size: 0.8rem;
+        margin-top: 0.6rem;
+    }
+
+    .btn-primary,
+    .btn-small {
+        padding: 0.7rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    .skill-bar {
+        margin: 0.7rem 0;
+    }
+
+    .skill-label {
+        font-size: 0.8rem;
+    }
+
+    .skill-track {
+        height: 8px;
+    }
+
+    .skill-fill {
+        font-size: 0.7rem;
+        padding-right: 0.4rem;
+    }
+
+    .contact-grid {
+        padding: 1.2rem;
+        border-radius: 16px;
+        gap: 1.2rem;
+    }
+
+    .contact-grid p {
+        font-size: 0.85rem;
+    }
+
+    .section-title {
+        margin-bottom: 1rem;
+    }
+
+    section.contact {
+        padding: 1.8rem 0 2.5rem;
+    }
+
+    .primary-nav a {
+        font-size: 0.85rem;
     }
 }
